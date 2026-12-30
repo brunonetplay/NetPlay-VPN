@@ -27,7 +27,7 @@
   ],
   "Networks": [
     {
-      "Name": "VIVO CONTROLE [01]",
+      "Name": "VIVO CONTROLE [01 teste]",
       "FLAG": "vivo",
       "Payload": "GET / HTTP/1.1[crlf]Host: v2.netssh2024.com[crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]Connection: Keep-Alive[crlf]User-Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36[crlf]Upgrade: websocket[crlf][crlf]",
       "SNI": "v2.netssh2024.com",
