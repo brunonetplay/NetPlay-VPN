@@ -1,8 +1,8 @@
 {
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "ReleaseNotes": "Nova Atualização Disponível",
   "UrlUpdate": "https://raw.githubusercontent.com/brunonetplay/NetPlay-VPN/refs/heads/main/config.json",
-  "Sms": "BOTAR LINK DO SMS AQUI",
+  "Sms": "",
   "EmailFeedback": "",
   "UrlContato": "https://wa.me/5511958144271",
   "UrlTermos": "",
